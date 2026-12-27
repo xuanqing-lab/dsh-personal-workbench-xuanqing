@@ -15,6 +15,8 @@ dsh-personal-workbench-xuanqing
 
 安装完成后点「立即启用」，就能从左侧打开「个人 AI 工作台」。
 
+> **新版 Harness 提示「版本不兼容」时**，先看工作台版本。如果首次安装仍选到 0.8.8，可在「添加插件」里输入 `dsh-personal-workbench-xuanqing@0.8.9`。新版本发布后，部分安装源会暂时选用旧版。已安装同名插件的用户请从「插件」→「个人 AI 工作台」→「版本」更新，无需卸载或清空记录。
+
 [![工作台实际界面：左侧是每日精选、助手任务和项目进展，右侧是 Data、用量与今日计划。](https://github.com/xuanqing-lab/dsh-personal-workbench-xuanqing/raw/refs/heads/main/site/preview.png)](https://github.com/xuanqing-lab/dsh-personal-workbench-xuanqing/raw/refs/heads/main/site/preview.png)
 
 *图中使用示例数据。首次打开即可添加自己的待办，接入的项目、日报和用量记录会显示在相应卡片。*

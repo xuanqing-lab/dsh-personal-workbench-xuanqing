@@ -14,6 +14,8 @@ dsh-personal-workbench-xuanqing
 
 安装完成后点「立即启用」，就能从左侧打开「个人 AI 工作台」。
 
-已安装的 0.8.3 和 0.8.4 可继续使用。迁移时请等聊天结束，再在同一个 Harness 配置中卸载旧包、安装新包。
+> **新版 Harness 提示「版本不兼容」时**，先看工作台版本。如果首次安装仍选到 0.8.8，可在「添加插件」里输入 `dsh-personal-workbench-xuanqing@0.8.9`。新版本发布后，部分安装源会暂时选用旧版。若安装源暂时没有新版，也可以使用本页下方的 [0.8.9 安装包](https://github.com/xuanqing-lab/dsh-personal-workbench-xuanqing/releases/download/v0.8.9/dsh-personal-workbench-xuanqing-0.8.9.tgz)。
+
+0.8.3 和 0.8.4 使用过其他包名，无法直接用于 Harness 0.3.0 或 0.4.0。迁移前请备份本地数据，参阅[旧包迁移说明](https://github.com/xuanqing-lab/dsh-personal-workbench-xuanqing/blob/main/START-HERE.md#如果已安装-083-或-084)。
 
 [安装与迁移说明](https://github.com/xuanqing-lab/dsh-personal-workbench-xuanqing)
