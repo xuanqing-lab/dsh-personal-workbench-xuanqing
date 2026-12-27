@@ -15,7 +15,7 @@ export function installWorkbenchUpdates(ctx,{moduleId,endpoint,petNamespace,buil
   let composing=false;
   const touch=event=>{runtime.lastInput=Date.now();if(event?.type==='compositionstart')composing=true;if(event?.type==='compositionend')composing=false;};
   ctx.effect(()=>{for(const event of listeners)document.addEventListener(event,touch,true);return()=>{for(const event of listeners)document.removeEventListener(event,touch,true);};});
-  ctx.inject(['modules','uiSession'],scope=>{
+  ctx.inject(['modules','uiSession','uiSession.sessionStatus'],scope=>{
     let stopped=false,checking=false,failedBuild='',timer;
     const read=()=>runtime.capture?.()||{};
     function blocked() {

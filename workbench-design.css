@@ -857,7 +857,6 @@ body:has(.pwb) {
 .pwb .pw-task-form button:disabled {opacity:.45}
 .pwb .pw-grid-canvas .pw-pet.pw-overview-pet .pw-pet-content {background:radial-gradient(ellipse at 12% 30%,rgba(150,215,220,.20),transparent 65%),radial-gradient(ellipse at 95% 90%,rgba(182,182,218,.12),transparent 60%),rgba(255,255,255,.2)}
 /* Give short conversations the remaining height inside the native scrolling surface. */
-.pw-assistant-dock .pw-workbench-chat [data-conversation-scroll] {display:flex;flex-direction:column}
 .pw-assistant-dock .pw-workbench-chat [data-conversation-scroll]>[data-slot="conversation.session"] {flex:1 0 auto}
 .pw-assistant-dock .pw-workbench-chat [data-conversation-scroll]>[data-composer-seat] {flex:0 0 auto;margin-top:auto}
 @container pw-root (max-width:560px) {.pwb .pw-plan .pw-calendar-grid[data-mode=week]>button{padding-inline:4px}}
